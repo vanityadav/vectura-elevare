@@ -1,4 +1,3 @@
-import './index.css'
 
 import App from './app.tsx'
 import { StrictMode } from 'react'

@@ -1,6 +1,6 @@
 import './main.css'
 
-import { LiftArea } from '@/components'
+import {LiftArea} from '@/components/lift-area'
 
 const App = () => {
   return (
